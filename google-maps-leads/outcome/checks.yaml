@@ -1,0 +1,14 @@
+checks:
+  - name: "free-route-osm"
+    description: "free route: a few bakeries from OpenStreetMap, normalized (no key)"
+    run: "o=$(mktemp) && c=$(mktemp) && python3 code/osm_places.py --bbox 31.45,74.25,31.60,74.45 --tag shop=bakery --limit 10 --out $o && python3 code/normalize_places.py $o $c --country PK && rm -f $o $c"
+    expect_regex: "ok \\d+ places\\nok \\d+ leads"
+    expect_exit: 0
+    timeout: 400
+    network: true
+  - name: "normalize-fixture"
+    description: "dedupe + phone normalization on a fixture"
+    run: "o=$(mktemp) && python3 code/normalize_places.py outcome/fixtures/places.json $o --country PK && grep -c '+924211110000' $o && rm -f $o"
+    expect_regex: "ok 2 leads \\(2 duplicates dropped\\)\\n1"
+    expect_exit: 0
+    network: false

@@ -1,0 +1,78 @@
+{
+  "1.1.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 26.14
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:09:27",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "apify-places",
+        "run": "r_861ef7825e",
+        "secs": 28.89
+      },
+      {
+        "at": "2026-12-04T18:01:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "osm-overpass",
+        "run": "r_22ed197f09",
+        "secs": 33.35
+      },
+      {
+        "at": "2026-12-04T18:17:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "osm-overpass",
+        "run": "r_100db3edc3",
+        "secs": 39.76
+      },
+      {
+        "at": "2026-12-04T18:18:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "osm-overpass",
+        "run": "r_1ddf26e6e7",
+        "secs": 9.95
+      },
+      {
+        "at": "2026-12-04T18:18:41",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "osm-overpass",
+        "run": "r_4915a621b8",
+        "secs": 33.09
+      },
+      {
+        "at": "2026-12-06T14:54:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "osm-overpass",
+        "run": "r_7ce813ead3",
+        "secs": 11.78
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 4,
+      "total": 6
+    },
+    "route": "osm-overpass",
+    "run": "r_7ce813ead3",
+    "secs": 11.78,
+    "total": 2
+  }
+}

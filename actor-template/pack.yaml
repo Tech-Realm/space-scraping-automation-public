@@ -1,0 +1,31 @@
+name: actor-template
+version: 1.1.0
+category: scraping-automation
+summary: "An Apify-style actor in plain Python: input schema -> polite crawl (robots.txt, delay, same host) -> dataset items in Apify's local storage layout. Runs locally or as a container."
+needs:
+  env: []
+  tools: ["python3"]
+tested_with: ["claude-opus-5-5"]
+license: "MIT"
+rights: "Our own written spec and code (Tech Realm). Third-party APIs are used under their own terms; no third-party code copied."
+status: tested
+public_candidate: true
+note: "check run 2026-12-03 on the owner's Mac (local fixture)"
+routes:
+  - id: local
+    cost: local
+    run: "python3 code/main.py --storage ./storage --input <json>"
+    needs: {tools: ["python3"], env: []}
+    note: "runs on any machine; no account"
+level: L0
+outcome_id: "actor-template"
+outcome: "An Apify-style actor in plain Python: input schema -> polite crawl (robots.txt, delay, same host) -> dataset items in Apify's local storage layout. Runs locally or as a container."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: local
+authored_by: agent:content

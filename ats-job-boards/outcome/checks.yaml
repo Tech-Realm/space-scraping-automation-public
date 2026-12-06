@@ -1,0 +1,11 @@
+checks:
+  - name: "next-data-fixture"
+    run: "python3 code/ats_extract.py outcome/fixtures/next.html 2>&1 >/dev/null"
+    expect_stdout: "ok 2 jobs"
+    expect_exit: 0
+    network: false
+  - name: "paylocity-fixture"
+    run: "python3 code/ats_extract.py outcome/fixtures/paylocity.html --kind paylocity 2>&1 >/dev/null"
+    expect_stdout: "ok 1 jobs"
+    expect_exit: 0
+    network: false

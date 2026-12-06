@@ -1,0 +1,9 @@
+id: scraping-automation-public
+title: "Scraping & automation (public packs)"
+category: data-growth
+category_title: "Data & growth"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the scraping-automation space: 4 complete public packs."
+license: MIT
+env: [APIFY_TOKEN]

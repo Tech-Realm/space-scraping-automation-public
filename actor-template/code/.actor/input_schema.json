@@ -1,0 +1,13 @@
+{
+  "title": "Site crawler input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {"title": "Start URLs", "type": "array", "editor": "requestListSources", "description": "Pages to start from"},
+    "maxPages": {"title": "Max pages", "type": "integer", "default": 20, "minimum": 1},
+    "sameHostOnly": {"title": "Stay on the start hosts", "type": "boolean", "default": true},
+    "urlPattern": {"title": "Follow only URLs matching (regex)", "type": "string", "editor": "textfield", "default": ".*"},
+    "delaySeconds": {"title": "Delay between requests (s)", "type": "number", "default": 0.5}
+  },
+  "required": ["startUrls"]
+}

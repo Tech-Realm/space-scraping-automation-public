@@ -1,0 +1,7 @@
+{
+  "searchStringsArray": ["bakery"],
+  "locationQuery": "Lahore, Pakistan",
+  "maxCrawledPlacesPerSearch": 50,
+  "language": "en",
+  "skipClosedPlaces": true
+}

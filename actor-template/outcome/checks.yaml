@@ -1,0 +1,8 @@
+checks:
+  - name: "actor-crawls-fixture"
+    description: "crawl a 2-page local fixture site and validate the dataset"
+    run: "sh code/check_actor.sh"
+    expect_regex: "^ok dataset has 2 items"
+    expect_exit: 0
+    timeout: 60
+    network: false

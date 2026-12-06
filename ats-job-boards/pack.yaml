@@ -1,0 +1,31 @@
+name: ats-job-boards
+version: 1.1.0
+category: scraping-automation
+summary: "Pull job postings from public job boards that embed JSON (Next.js __NEXT_DATA__, Paylocity pageData) with plain HTTP, for lead research."
+needs:
+  env: []
+  tools: ["python3", "curl"]
+tested_with: ["claude-opus-5-5"]
+license: "MIT"
+rights: "Our own written spec and code (Tech Realm). Third-party APIs are used under their own terms; no third-party code copied."
+status: tested
+public_candidate: true
+note: "fixture checks run 2026-12-03"
+routes:
+  - id: local
+    cost: local
+    run: "python3 code/ats_extract.py <url>"
+    needs: {tools: ["python3"], env: []}
+    note: "plain HTTP, no account"
+level: L0
+outcome_id: "ats-job-boards"
+outcome: "Pull job postings from public job boards that embed JSON (Next.js __NEXT_DATA__, Paylocity pageData) with plain HTTP, for lead research."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, curl"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: local
+authored_by: agent:content
