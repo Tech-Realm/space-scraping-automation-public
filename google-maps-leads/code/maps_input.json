@@ -1,6 +1,6 @@
 {
   "searchStringsArray": ["bakery"],
-  "locationQuery": "Lahore, Pakistan",
+  "locationQuery": "Leeds, United Kingdom",
   "maxCrawledPlacesPerSearch": 50,
   "language": "en",
   "skipClosedPlaces": true
