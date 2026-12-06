@@ -1,6 +1,6 @@
 [
- {"title": "Example Bakery", "categoryName": "Bakery", "address": "1 Main Blvd, Lahore", "city": "Lahore", "phone": "042 1111 0000", "website": "https://bakery.example.com/", "totalScore": 4.5, "reviewsCount": 120, "placeId": "p1", "url": "https://maps.example.com/p1"},
- {"title": "Example Bakery", "categoryName": "Bakery", "address": "1 Main Blvd, Lahore", "city": "Lahore", "phone": "+92 42 1111 0000", "placeId": "p1"},
- {"title": "Sample Pharmacy", "categoryName": "Pharmacy", "address": "2 Canal Rd, Lahore", "city": "Lahore", "phoneUnformatted": "+924222220000", "placeId": "p2"},
+ {"title": "Example Bakery", "categoryName": "Bakery", "address": "1 Main Blvd, Multan", "city": "Multan", "phone": "042 1111 0000", "website": "https://bakery.example.com/", "totalScore": 4.5, "reviewsCount": 120, "placeId": "p1", "url": "https://maps.example.com/p1"},
+ {"title": "Example Bakery", "categoryName": "Bakery", "address": "1 Main Blvd, Multan", "city": "Multan", "phone": "+92 42 1111 0000", "placeId": "p1"},
+ {"title": "Sample Pharmacy", "categoryName": "Pharmacy", "address": "2 Canal Rd, Multan", "city": "Multan", "phoneUnformatted": "+924222220000", "placeId": "p2"},
  {"title": "", "placeId": "p3"}
 ]
